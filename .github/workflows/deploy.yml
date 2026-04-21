@@ -47,8 +47,13 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository's dist folder
-          path: './dist'
+          path: 'dist'
+          
+      - name: Upload standard artifact (for inspection)
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
           
       - name: Deploy to GitHub Pages
         id: deployment
