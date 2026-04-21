@@ -30,7 +30,7 @@ const Header = () => {
     }}>
       <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', cursor: 'pointer' }}>
         {/* Mimicking the logo uploaded by the user with the bridge shape above */}
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" style={{ width: '60px', height: 'auto', marginBottom: '2px' }}>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" style={{ width: '60px', height: 'auto', marginBottom: '-15px' }}>
           <path d="M 50 50 L 250 48 L 210 170 L 125 170 C 125 110, 118 85, 105 85 C 92 85, 85 110, 85 170 L 65 170 Z"
             fill="var(--accent-red)"
             stroke="var(--accent-red)"
